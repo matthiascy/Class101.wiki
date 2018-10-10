@@ -1,1 +1,40 @@
+========
+Class101
+========
+
 Welcome to the Class101 wiki!
+
+Introduction
+============
+
+This a Haskell teaching game written in Haskell. The scene of game happens in a
+*factory*. Haskell terms like function, functor, monad, bottom, etc. are
+interpreted as different objects in the factory. The product line is the
+simulation of the execution of the program.
+
+Terms-Objects mapping
+=====================
+
+Reference books
+===============
+
+`Haskell Programming From First Principles`_
+`Learn You a Haskell for Great Good!`_
+
+
+Elements de conception de gameplay
+==================================
+
+- Coeur de gameplay
+- Controles
+- Camers
+- Characters
+- Feedback
+- Assistance
+- Boucle OCR + Means
+- Regles du jeu
+- Menus
+
+
+.. _`Haskell Programming From First Principles`: http://haskellbook.com
+.. _`Learn You a Haskell for Great Good!`:       http://learnyouahaskell.com
